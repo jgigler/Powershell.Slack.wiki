@@ -5,6 +5,7 @@ Powershell.Slack is a set of two functions which you will need to copy and paste
 There are two functions that you will need to use in order to send messages to slack.
 
 **New-SlackRichNotification** creates the message. You can use this to add things like text, colour, tables, images, etc...
+
 **Send-SlackNotification** takes the message and sends it to the specified Webhook URL.
 
 ##Create a Webhook:
